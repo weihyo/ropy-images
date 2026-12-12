@@ -1,6 +1,6 @@
 # Ropy Images
 
-Screenshots and promotional images for [Ropy](https://github.com/StudentWeis/ropy).
+Screenshots and promotional images for [Ropy](https://github.com/weihyo/ropy).
 Image assets live here so they do not increase the application repository size.
 
 ## Theme showcase
